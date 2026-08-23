@@ -1,3 +1,5 @@
+#ifndef L298N
+#define L298N
 #include "parentClass.h"
 class L298N : public parentClass{
     public:
@@ -7,3 +9,4 @@ class L298N : public parentClass{
     void backward(int speed) override;
     void Stop() override;
 }
+#endif

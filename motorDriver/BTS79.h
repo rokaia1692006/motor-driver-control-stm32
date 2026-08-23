@@ -1,3 +1,5 @@
+#ifndef BTS79
+#define BTS79
 #include "parentClass.h"
 class BTS79 : public parentClass{
     public:
@@ -7,3 +9,4 @@ class BTS79 : public parentClass{
     void backward(int speed) override;
     void Stop() override;
 }
+#endif

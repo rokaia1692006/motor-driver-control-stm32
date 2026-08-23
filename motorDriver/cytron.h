@@ -1,3 +1,5 @@
+#ifndef Cytron
+#define Cytron
 #include "parentClass.h"
 class Cytron : public parentClass{
     public:
@@ -7,3 +9,4 @@ class Cytron : public parentClass{
     void backward(int speed) override;
     void Stop() override;
 }
+#endif

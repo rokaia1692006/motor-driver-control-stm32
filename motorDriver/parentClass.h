@@ -1,3 +1,5 @@
+#ifndef parentClass
+#define parentClass
 class parentClass{
     public:
     // each driver needs max 3 pins 
@@ -13,3 +15,4 @@ class parentClass{
 
 
 }
+#endif
