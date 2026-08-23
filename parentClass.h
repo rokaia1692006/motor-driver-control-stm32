@@ -1,0 +1,14 @@
+class parentClass{
+    public:
+    // each driver needs max 3 pins 
+    // last pin can be -1 if only 2 pins 
+    Driver(int p1 , int p2 , int p3 = -1): _p1(p1),_p2(p2),_p3(p3),_speed(speed){}
+    virtual void init() = 0 ; 
+    virtual void forward(int speed) = 0 ;
+    virtual void backward(int speed) = 0 ; 
+    virtual void Stop() = 0 ;
+    private:
+    int _p1,_p2,_p3,_speed;
+
+
+}
