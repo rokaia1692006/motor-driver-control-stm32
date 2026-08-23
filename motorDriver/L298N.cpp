@@ -1,5 +1,5 @@
 #include "L298N.h"
-void init(){
+void L298N::init(){
     pinMode(_p1,OUTPUT);
     pinMode(_p2,OUTPUT);
     pinMode(_p3,OUTPUT);
@@ -19,7 +19,7 @@ void L298N::backward(int speed){
     analogWrite(_p3,speed);
     
 }
-void L298N::STOP(int speed){
+void L298N::STOP(){
     // both pins low speed  = 0 ;
     digitalWrite(_p1,LOW);
     digitalWrite(_p2,LOW);
