@@ -1,5 +1,5 @@
-#ifndef parentClass
-#define parentClass
+#ifndef PARENT_CLASS_H
+#define PARENT_CLASS_H
 class parentClass{
     public:
     // each driver needs max 3 pins 
@@ -9,10 +9,10 @@ class parentClass{
     virtual void init() = 0 ; 
     virtual void forward(int speed) = 0 ;
     virtual void backward(int speed) = 0 ; 
-    virtual void Stop() = 0 ;
-    private:
+    virtual void STOP() = 0 ;
+    protected:
     int _p1,_p2,_p3,_speed;
 
 
-}
+};
 #endif

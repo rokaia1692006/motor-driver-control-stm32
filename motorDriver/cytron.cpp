@@ -1,4 +1,6 @@
-#include "Cytron.h"
+#include "cytron.h"
+
+#include <Arduino.h>
 void Cytron::init(){
     pinMode(_p1,OUTPUT);
     pinMode(_p2,OUTPUT);

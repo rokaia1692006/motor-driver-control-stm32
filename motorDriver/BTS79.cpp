@@ -1,4 +1,6 @@
 #include "BTS79.h"
+
+#include <Arduino.h>
 void BTS79::init(){
     pinMode(_p1,OUTPUT);
     pinMode(_p2,OUTPUT);

@@ -1,4 +1,6 @@
 #include "L298N.h"
+
+#include <Arduino.h>
 void L298N::init(){
     pinMode(_p1,OUTPUT);
     pinMode(_p2,OUTPUT);
